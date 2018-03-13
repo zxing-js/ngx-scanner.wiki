@@ -1,1 +1,7 @@
-Welcome to the ngx-zxing wiki!
+Welcome little padawan!
+
+Make sure you take a look at the pages menu. ➡️ 
+
+We have some pages that tryies to help you on using this module.
+
+Good luck!
