@@ -9,4 +9,4 @@ Good luck!
 - [[Getting Started|Getting Started]]
 - [[Limitations|Limitations]]
 - [[Performance Considerations|Performance Considerations]]
-- [_coming soon_] Advanced Usage
+- [[Advanced Usage|Advanced Usage]]
