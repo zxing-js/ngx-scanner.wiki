@@ -1,3 +1,30 @@
+## Installation
+
+To install this package, run:
+
+```bash
+yarn add @zxing/ngx-scanner@latest
+```
+
+or
+
+```bash
+npm i @zxing/ngx-scanner@latest --save
+```
+
+Then import it into your Angular `Module`, see [Usage](#usage).
+
+
+### Installation Problems
+
+If you experience problems upon installing the component, please run
+```bash
+npm install --global --production windows-build-tools
+```
+and try again. If the problem still occurs, file an [issue](/zxing-js/ngx-scanner/issues/new).
+
+## Usage
+
 Import it on your module file:
 
 ```typescript
