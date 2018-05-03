@@ -1,4 +1,4 @@
-## Structure-side
+## Structure-side (HTML)
 
 You can use some very cool attributes if you want:
 
@@ -23,7 +23,7 @@ You can use some very cool attributes if you want:
 | `camerasFound`            |         | Emits an array of video-devices after view was initialized.                            |
 | `scanSuccess`             |         | Emits the result as string, after a valid QR code was scanned.                         |
 
-## Script-side
+## Logic-side (TypeScript)
 
 You can reference the component from the template and do awesome things in the script side:
 
