@@ -6,7 +6,7 @@
 let scanner = new ZXingScannerComponent();
 ```
 
-### [`scanner.hasPermissions`][0] check
+### [`scanner.hasPermission`][0] check
 
 [![zxing-js 2fngx-scanner 1](https://user-images.githubusercontent.com/3942006/41470107-f61bd7f4-7085-11e8-94a7-b7446ce58cb3.png)](https://docs.google.com/drawings/d/1hbgMyl0AbaCtsdsy_BW6EizarFetNGn-WHh0woQbWyg/edit?usp=sharing)
 
@@ -18,7 +18,7 @@ let scanner = new ZXingScannerComponent();
 
 > Below we have something I call `qubool` (quantum `bool`eans), because they're booleans with multiple values, more than 0 and 1, like a `qubit`.
 
-### [`scanner.hasPermissions`][0]
+### [`scanner.hasPermission`][0]
 
 | State       | Description
 | :---------: | :--
