@@ -57,3 +57,27 @@ Put the component in the interface:
 ```
 
 And that's it! 😉
+
+### Choosing what decoders to run
+
+By default the component comes with QR code decoder enabled, to enable more decoders at once you can simply make use of the `formats` property like that:
+
+```html
+<zxing-scanner [formats]="['QR_CODE', 'EAN_13', 'CODE_128', 'DATA_MATRIX']"></zxing-scanner>
+```
+
+You can also map the formats with the library's enum and pass them from the component:
+
+```html
+<zxing-scanner [formats]="allowedFormats"></zxing-scanner>
+```
+
+```typescript
+import { BarcodeFormat } from '@zxing/library';
+
+export class MyComponent {
+
+  allowedFormats = [ BarcodeFormat.QR_CODE, BarcodeFormat.EAN_13, BarcodeFormat.CODE_128, BarcodeFormat.DATA_MATRIX /*, ...*/ ];
+
+}
+```
