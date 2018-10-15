@@ -81,3 +81,7 @@ export class MyComponent {
 
 }
 ```
+
+#### Available formats (decoders)
+
+For a list of available formats, please visit our core package. As this feature relies directly on the ZXing's core, so you can find the available formats here: https://github.com/zxing-js/library/blob/master/src/core/BarcodeFormat.ts
