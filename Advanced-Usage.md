@@ -4,11 +4,12 @@ You can use some very cool attributes if you want:
 
 ```html
 <zxing-scanner
-    [scannerEnabled]="scannerEnabled"
-    [autofocusEnabled]="autofocusEnabled"
-    [device]="desiredDevice"
+    [enable]="scannerEnabled"
+    [(device)]="desiredDevice"
     [torch]="torch"
+    [torchCompatible]="torchCompatible"
     (camerasFound)="camerasFoundHandler($event)"
+    (camerasNotFound)="camerasNotFoundHandler($event)"
     (scanSuccess)="scanSuccessHandler($event)"
     (scanError)="scanErrorHandler($event)"
     (scanFailure)="scanFailureHandler($event)"
@@ -19,12 +20,13 @@ You can use some very cool attributes if you want:
 
 | Attribute                 | Default | Description                                                                            |
 |---------------------------|---------|----------------------------------------------------------------------------------------|
-| `scannerEnabled`          | `true`  | Starts and Stops the scanning.                                                         |
-| `autofocusEnabled`        | `true`  | Enables or disables the autofocus-feature of the camera.                               |
-| `device`                  |         | The video-device used for scanning (use one of the devices emitted by `camerasFound`). |
+| `enable`          | `true`  | Starts and Stops the scanning.                                                         |
+| `autofocusEnabled`        | `true`  | Not working at the moment, needs `ImageCapture` API implementation.                               |
+| `device`                  |         | The video-device used for scanning (use one of the devices emitted by `camerasFound`), it can be set or emit some value. |
 | `torch` _experimental_  |         | Can turn on/off the device flashlight.                                              |
-| `cssClass` _deprecated_ |         | Will be appended to the video-element e.g. for resizing it.                            |
+| `torchCompatible` _experimental_  |         | Tells if the device's torch is compatible w/ the scanner.                                              |
 | `camerasFound`            |         | Emits an array of video-devices after view was initialized.                            |
+| `camerasNotFound`            |         | Emits a void event when cameras aren't found.                            |
 | `scanSuccess`             |         | Emits the result as string, after a valid QR code was scanned.                         |
 | `scanError`               |         | Emitted when some error occours during the scan proccess.                         |
 | `scanFailure`             |         | Emitted when the scanner couldn't decode any relsult from the media stream.                         |
@@ -63,17 +65,15 @@ export class AppComponent {
 
 ## Preview element's size
 
-In your CSS, define an extra class and pass it to the component with the `cssClass`-parameter. CSS might look like this:
+To customize CSS, please make use of Angular default piercing methods:
 
 ```css
-/deep/ .small-video {
-    max-height: 70vh;
-    width: 100vw;
-    object-fit: contain;
+:host zxing-scanner::ng-deep <some-element> {
+  max-height: 70vh;
+  width: 100vw;
+  object-fit: contain;
 }
 ```
 
 Due to view-encapsulation it is required that the CSS-class that is to be used can be 'seen' from inside the scanner-component. 
-In the example this is achieved with the `/deep/` keyword. 
-Since this is not the best way to achieve the desired behavior and `/deep/` is deprecated by Angular, 
-the attribute will be removed in the next major version of the component (2.x) and replaced by an `ngTemplate` solution.
+In the example this is achieved with the [`::ng-deep`](https://blog.angular-university.io/angular-host-context/) help. 
