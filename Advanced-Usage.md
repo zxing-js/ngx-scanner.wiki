@@ -7,7 +7,7 @@ You can use some very cool attributes if you want:
     [enable]="scannerEnabled"
     [(device)]="desiredDevice"
     [torch]="torch"
-    [torchCompatible]="torchCompatible"
+    (torchCompatible)="onTorchCompatible($event)"
     (camerasFound)="camerasFoundHandler($event)"
     (camerasNotFound)="camerasNotFoundHandler($event)"
     (scanSuccess)="scanSuccessHandler($event)"
