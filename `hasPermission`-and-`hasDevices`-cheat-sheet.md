@@ -24,7 +24,7 @@ let scanner = new ZXingScannerComponent();
 | :---------: | :--: | :--
 | `true`      | ✔     | Permission Granted.
 | `false`     | ❌    | Permission Denied.
-| `unedfined` | ❔    | Not checked yet.
+| `undefined` | ❔    | Not checked yet.
 | `null`      | ⭕    | Check has failed and the state couldn't be updated.
 
 ### [`scanner.hasDevices`][1]
@@ -33,7 +33,7 @@ let scanner = new ZXingScannerComponent();
 | :---------: | :--: | :--
 | `true`      | ✔     | Usable devices found. 
 | `false`     | ❌    | No available devices.
-| `unedfined` | ❔    | Not checked yet.
+| `undefined` | ❔    | Not checked yet.
 | `null`      | ⭕    | Check has failed and the state couldn't be updated.
 
 [0]: https://github.com/zxing-js/ngx-scanner/blob/c08b0576b084dc4a5a179e0bfdd20b0edc493191/src/app/modules/zxing-scanner/zxing-scanner.component.ts#L65
