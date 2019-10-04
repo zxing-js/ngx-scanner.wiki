@@ -76,4 +76,6 @@ To customize CSS, please make use of Angular default piercing methods:
 ```
 
 Due to view-encapsulation it is required that the CSS-class that is to be used can be 'seen' from inside the scanner-component. 
-In the example this is achieved with the [`::ng-deep`](https://blog.angular-university.io/angular-host-context/) help. 
+In the example this is achieved with the [`::ng-deep`](https://blog.angular-university.io/angular-host-context/) help.
+
+To learn more about styling Angular components please check: https://angular.io/guide/component-styles
