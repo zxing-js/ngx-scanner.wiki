@@ -44,7 +44,7 @@ import { ViewChild } from '@angular/core';
 
 export class AppComponent {
 
-  @ViewChild('scanner')
+  @ViewChild('scanner', { static: false })
   scanner: ZXingScannerComponent;
 
   /**
