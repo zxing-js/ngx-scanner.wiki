@@ -28,8 +28,8 @@ You can use some very cool attributes if you want:
 | `camerasFound`            |         | Emits an array of video-devices after view was initialized.                            |
 | `camerasNotFound`            |         | Emits a void event when cameras aren't found.                            |
 | `scanSuccess`             |         | Emits the result as string, after a valid QR code was scanned.                         |
-| `scanError`               |         | Emitted when some error occours during the scan proccess.                         |
-| `scanFailure`             |         | Emitted when the scanner couldn't decode any relsult from the media stream.                         |
+| `scanError`               |         | Emitted when some error occurs during the scan process.                         |
+| `scanFailure`             |         | Emitted when the scanner couldn't decode any result from the media stream.                         |
 | `scanComplete`            |         | Emitted after any scan attempt, no matter what.                                   |
 
 ## Logic-side (TypeScript)
