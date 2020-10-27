@@ -3,12 +3,16 @@
 To install this package, run:
 
 ```bash
+yarn add @zxing/browser@latest 
+yarn add @zxing/library@latest
 yarn add @zxing/ngx-scanner@latest
 ```
 
 or
 
 ```bash
+npm i @zxing/browser@latest --save
+npm i @zxing/library@latest --save
 npm i @zxing/ngx-scanner@latest --save
 ```
 
