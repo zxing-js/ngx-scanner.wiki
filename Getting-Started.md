@@ -4,7 +4,7 @@ To install this package, run:
 
 ```bash
 yarn add @zxing/browser@latest 
-yarn add @zxing/library@0.18.3 
+yarn add @zxing/library@latest
 yarn add @zxing/ngx-scanner@latest
 ```
 
@@ -12,11 +12,9 @@ or
 
 ```bash
 npm i @zxing/browser@latest --save
-npm i @zxing/library@0.18.3 --save
+npm i @zxing/library@latest --save
 npm i @zxing/ngx-scanner@latest --save
 ```
-
-Make sure you use version `0.18.3` of `@zxing/library` as the latest version currently has issues with 1D-codes (see #419)
 
 Then import it into your Angular `Module`, see [Usage](#usage).
 
